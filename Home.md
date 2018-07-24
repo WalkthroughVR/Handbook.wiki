@@ -2,3 +2,4 @@ Below you'll find all of Walkthrough's documentation of how we operate as a comp
 
 * Walkthrough Values
 * [Meeting Types & Cadences](https://github.com/WalkthroughVR/Handbook/wiki/Company-Meetings)
+* [Competitive Landscape](https://github.com/WalkthroughVR/Handbook/wiki/Competitors)
