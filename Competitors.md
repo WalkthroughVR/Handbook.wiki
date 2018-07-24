@@ -1,12 +1,14 @@
 3D Scanning Tech
+* http://sendreality.com/
 * https://geocv.com
 * https://matterport.com
+* https://canvas.io/
 * https://www.faro.com/
 * https://virtualrealestate3d.com/
 * https://www.immoviewer.com/
 * https://www.navvis.com/
 * http://www.e-rent.de/index.htm
-* https://canvas.io/
+
 
 
 3D Scanning Tech & Providing Service To Realtors
