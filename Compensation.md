@@ -4,16 +4,38 @@ Our hope is that by making our compensation model transparent, we build trust am
 
 We’re constantly revisiting our model but here it is for now: 
 
-
 ## Salaries are calculated by:
-* Base + Benefits + OKR
-
-
+* Base x Influence x Salary Choice x OKR + Benefits
+![Salary Compensation](http://i67.tinypic.com/2lc8h2x.png)
+<br><br>
 ## How our salaries are calculated:
-* Base Salary
-* Annual Benefits Value
-* Salary vs Equity Choice - New team members after their first month of employment, have the choice of either choosing more salary or more equity. The amount of salary and equity varies on the role. 
-* OKR Results
+* **Base Salary** - We use Salary.com as well as GlassDoor.com to get an initial salary base for all roles.
+![]( http://i68.tinypic.com/33upxjl.png)
+<br><br> 
+* **Influence** - Rather than focus on "experience" or "tenure", we prefer to give our team members much more actionable ways of advancing themselves in the organization. 
+![](http://i68.tinypic.com/24b5ket.png)
+<br><br>
+* **Annual Benefits Value** - We cover $6,000 in health insurance towards an individual paid out in cash. 
+
+<br><br>
+* **Salary vs Equity Choic**e - New team members after their first month of employment, have the choice of either choosing more salary or more equity. <br>
+![](http://i65.tinypic.com/98d2c4.png)
+<br><br>
+* **OKR Results** - Objectives & Key Result Compensation is our way of aligning everyone in the company to be working towards the most important objective. We set OKR's every quarter as a team and the goal is that everyone participates in discussing what we should & should not be working on. 
+![](http://i66.tinypic.com/2j34o74.png)
+<br><br>
+
+## Benefits:
+**One-time:**
+* Up to $1,000 reimbursement for computer upgrades (new laptop, upgrading computer parts)
+* Up to $1,000 reimbursement to create the best working environment (monitors, standing desks, etc)
+* Beddit Sleep Tracker - we believe that great sleep leads to a happier healthier life. So we’re proactive in providing this to all of our team members when they join.
+
+**Annually:**
+* $6,000 contribution towards your health insurance paid out in cash
+
+**Additional Benefits:**
+* Buy any audible or kindle book on the company account
 
 
 ## What is not included:
@@ -29,17 +51,7 @@ We’re constantly revisiting our model but here it is for now:
 
 
 
-## Benefits:
-**One-time:**
-* Up to $1,000 reimbursement for computer upgrades (new laptop, upgrading computer parts)
-* Up to $1,000 reimbursement to create the best working environment (monitors, standing desks, etc)
-* Beddit Sleep Tracker - we believe that great sleep leads to a happier healthier life. So we’re proactive in providing this to all of our team members when they join.
 
-**Annually:**
-* $6,000 contribution towards your health insurance
-
-**Additional Benefits:**
-* Buy any audible or kindle book on the company account
 
 
 
