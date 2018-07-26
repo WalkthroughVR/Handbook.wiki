@@ -46,7 +46,7 @@ Base x Influence x Salary Choice x OKR + Benefits
 ## Things we don’t take account of today which we’d like to solve:
 * Taxes - For example if you live in a country where taxes are closer to 40-50% of your earnings. 
 * Exchange rate changes - Because we’re a distributed team, if the exchange rate works in your favor that is obviously a good thing. What happens when the exchange rate drops?
-* Loyalty - For every year a teammate is with us at Walkthrough, they’ll receive a general pay raise of 5%. This is applied on top of all the above. 
+* Loyalty - Should a teammate  with us at Walkthrough, automatically receive a pay raise of 5% every year? 
 
 
 
