@@ -33,13 +33,14 @@ Base x Influence x Salary Choice x OKR + Benefits
 
 **Annually:**
 * $6,000 contribution towards your health insurance paid out in cash
+* 28 Days Paid Time Off - Because team members may celebrate different holidays, we roll up paid time off and vacation time together. You may choose to work on Labor Day, so you should have the choice to take a different day off. 
 
 **Additional Benefits:**
 * Buy any audible or kindle book on the company account
 
 
 ## What is not included:
-* Location - Today we do not adjust salaries based on where a person lives. This is a life choice on “how” someone spends their money and the company should not be penalized because of the decisions an individual has made. 
+* Location - Today we do not adjust salaries based on where a person lives. 
 * Dependents
 
 
